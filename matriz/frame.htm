@@ -1,0 +1,153 @@
+<html>
+<head><title>DESCRITIVA I</title></head>
+<frameset cols="180,100%" border="0" frameborder="no" framespace="0">
+<frame src="sumario.htm" name="index" noresize>
+<frame src="apresent.htm" name="top" scrolling="yes">
+</frameset>
+<noframes>
+
+<BODY  bgcolor="#FFFFFF" link="#000000" vlink="#808080" onLoad="timerONE=window.setTimeout('scrollit_r2l(50)',500);">
+<SCRIPT LANGUAGE="JavaScript">
+
+
+<!-- Beginning of JavaScript Applet ------------------->
+
+
+
+
+
+function scrollit_r2l(seed)
+
+
+{
+
+
+        var m1  = "Esta página foi construida pelos alunos:"; 
+
+
+        var m2  = "William Luis & Ronilson Araújo no 2º Semestre de 1996 ";
+
+
+        var m3  = "e atualizada por William Luis no 1º Semestre de 1997.";
+
+
+        var m4  = "  ";
+
+
+        var m5  = "  ";
+
+
+        var m6  = " ";
+
+
+        var msg=m1+m2+m3+m4+m5+m6;
+
+
+        var out = " ";
+
+
+        var c   = 1;
+
+
+
+
+
+        if (seed > 100) {
+
+
+                seed--;
+
+
+                var cmd="scrollit_r2l(" + seed + ")";
+
+
+                timerTwo=window.setTimeout(cmd,50);
+
+
+        }
+
+
+        else if (seed <= 100 && seed > 0) {
+
+
+                for (c=0 ; c < seed ; c++) {
+
+
+                        out+=" ";
+
+
+                }
+
+
+                out+=msg;
+
+
+                seed--;
+
+
+                var cmd="scrollit_r2l(" + seed + ")";
+
+
+                    window.status=out;
+
+
+                timerTwo=window.setTimeout(cmd,50);
+
+
+        }
+
+
+        else if (seed <= 0) {
+
+
+                if (-seed < msg.length) {
+
+
+                        out+=msg.substring(-seed,msg.length);
+
+
+                        seed--;
+
+
+                        var cmd="scrollit_r2l(" + seed + ")";
+
+
+                        window.status=out;
+
+
+                        timerTwo=window.setTimeout(cmd,50);
+
+
+                }
+
+
+                else {
+
+
+                        window.status=" ";
+
+
+                        timerTwo=window.setTimeout("scrollit_r2l(100)",45);
+
+
+                }
+
+
+        }
+
+
+}
+
+
+// -- End of JavaScript code -------------- -->
+
+
+</SCRIPT>
+
+
+
+
+</noframes>
+</frameset>
+<body>
+</html>

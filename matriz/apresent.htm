@@ -1,0 +1,81 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<HEAD>
+   <TITLE></TITLE>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+
+var str="" 
+
+
+function setMessage()
+
+
+{
+
+
+    if (str == "")
+
+
+    {
+
+
+        for (var ii = 0; ii < 120; ii += 10) {str = str + "          "}
+
+
+        str = str + 
+"Esta página foi construida pelos alunos: William Luis & Ronilson Araújo no 2º Semestre de 1996 e atualizada por William Luis no 1º Semestre de 1997.      E-mails: angela@npd.ufpe.br                galvao@npd.ufpe.br            wlc@cac.ufpe.br"; 
+
+
+    }
+
+
+    else
+
+
+    {
+
+
+        str = str.substring(2, str.length)
+
+
+    }
+
+
+    window.status = str
+
+
+    JSCTimeOutID = window.setTimeout('setMessage()',160)
+
+
+}
+
+
+</SCRIPT>
+</HEAD>
+   <META NAME="Author" CONTENT="William">
+   </HEAD>  
+<BODY bgcolor="#ffffff" text="#000000" link="#00aaaa" onload="JSCTimeOutID = window.setTimeout('setMessage()',500);">
+<font face="arial" size=2>
+<blockquote>
+<H1 ALIGN=CENTER><B>Apresenta&ccedil;&atilde;o</B></H1>
+
+<P><B>Este texto did&aacute;tico visa o treinamento no registro das informa&ccedil;&otilde;es
+contidas em suportes informacionais impressos em geral (monografia, livros,
+folhetos etc.) utilizando o computador como recurso did&aacute;tico. </B>
+<P><B>A descri&ccedil;&atilde;o dessas informa&ccedil;&otilde;es tem por
+base a tradu&ccedil;&atilde;o brasileira da 2&ordm; edi&ccedil;&atilde;o
+do Anglo-American Cataloguing Rules (AACR2), em especial os cap&iacute;tulos
+1, 2 e 21. As aplica&ccedil;&otilde;es e simula&ccedil;&otilde;es de exemplos
+usados, n&atilde;o dispensam o uso do AACR2, por parte dos alunos.</B>
+<P><B><FONT SIZE=+2><CENTER>Explica&ccedil;&atilde;o de uso</CENTER></FONT>
+<P><B>- Cada palavra sublinhada (link) quando clicada abre novas p&aacute;ginas
+para consulta.</B>
+<P><B>- H&aacute; retorno para o in&iacute;cio do texto.</B>
+
+<p><br>
+
+</blockquote>
+</BODY>
+</HTML>
